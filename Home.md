@@ -28,8 +28,10 @@ Extract - tar -xf reveng-2.1.1.1.tar.xz
 cd reveng-2.1.1
 
 Compile for Linux
-   - gcc -O3 -Wall -ansi -c bmpbit.c cli.c model.c poly.c preset.c \reveng.c
-   - cd contrib
-   - gcc -O3 -Wall -ansi -c getopt.c
-   - cd ..
-   - gcc -o reveng bmpbit.o cli.o model.o poly.o preset.o reveng.o \contrib/getopt.o
+gcc -O3 -Wall -ansi -c bmpbit.c cli.c model.c poly.c preset.c \reveng.c
+cd contrib
+gcc -O3 -Wall -ansi -c getopt.c
+cd ..
+gcc -o reveng bmpbit.o cli.o model.o poly.o preset.o reveng.o \contrib/getopt.o
+
+Check for good install - ./reveng -h
